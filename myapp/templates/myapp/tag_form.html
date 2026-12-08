@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>  
+    <title>Add Tag</title>
+</head>
+<body>
+    <h1>
+        Add tag
+    </h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Save Tag</button>
+    </form>
+    <p>
+        <a href="/tags/">Back to tags</a>
+    </p>
+</body>
+</html>

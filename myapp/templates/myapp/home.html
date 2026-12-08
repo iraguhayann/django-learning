@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJANGO</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin:0;
+            padding: 0%;
+        }
+        h1 {
+           color: #0c4b33;
+           margin-bottom: 15px;
+           font-size: 2rem;
+        }
+    
+    </style>
+</head>
+<body>
+    <h1>WELCOME TO MY DJANGO PROJECT</h1>
+    
+    <nav>
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'user_list' %}">Users</a>
+        <a href="{% url 'admin:index' %}">Admin</a>
+        <a href="{% url 'post_list' %}">Posts</a>
+    </nav>
+    <hr>
+    {% block content %}{% endblock %}
+</body>
+</html>
